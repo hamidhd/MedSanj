@@ -1,0 +1,6 @@
+{
+  "name": "مِدسِنج — سامانه محاسبه‌گرها و مفسرهای بالینی",
+  "description": "مجموعه جامع ۲۰ ابزار محاسباتی و تفسیری پزشکی بر پایه فرمول‌ها و راهنماهای معتبر جهانی شامل CKD-EPI 2021، PhenoAge، فرامینگهام، FIB-4، WHO، ACG، ASCCP و PCOS 2023.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
